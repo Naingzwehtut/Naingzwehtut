@@ -1,7 +1,7 @@
 # Hi, I'm Naing Zwe Htut
-### Computer Science Student | Full-Stack Developer | Aspiring Quant Trader
+### Software Engineer | Computer Science Student | Day Trader
 
-I am a Computer Science student passionate about building highly performant, real-world web applications and bridging the gap between software engineering and financial markets through quantitative research and algorithmic trading.
+I'm a Computer Science student at Rangsit University who builds and ships real-world software: full-stack web apps, backend APIs and AI developer tools. Outside of code, I'm a day trader, and I build my own tools to trade with more discipline.
 
 ---
 
@@ -70,37 +70,37 @@ I am a Computer Science student passionate about building highly performant, rea
   <tr>
     <td width="50%" valign="top">
 
-###  Pharmacy POS System
-> A production-ready pharmacy management system optimizing sales and inventory workflows.
+###  [greenlight](https://github.com/Naingzwehtut/greenlight)
+> An AI agent that turns red CI green.
 
-*   **Core Engineering:** Dynamic inventory pipelines, role-based access control, and automated expiry tracking alerts.
-*   **Analytics:** Integrated dashboard visualizing sales data, profit-margin calculation, and critical stock level metrics.
+*   **What it does:** Reads failing GitHub Actions logs, reproduces the failing checks, fixes the code, verifies with the project's own tests and opens a pull request.
+*   **Built with:** Strict TypeScript, Node.js and GitHub Actions, with guardrails that reject "fixes" that skip tests.
     </td>
     <td width="50%" valign="top">
 
-###  Trading Journal
-> An analytical metrics tracker engineered for active retail and algorithmic day traders.
+###  [Pharmacy POS System](https://github.com/Naingzwehtut/pharmacy-pos)
+> A point-of-sale and management system built for a real pharmacy client.
 
-*   **Risk Metrics:** Automates computation of win/loss ratios, risk-to-reward dynamics, and custom strategy performance metrics.
-*   **Data Aggregation:** Centralized system designed to remove psychological variance by highlighting pure statistical edge.
+*   **Features:** Inventory with expiry alerts, sales and profit reporting, receipts and admin/cashier roles.
+*   **Built with:** React, Flask and PostgreSQL. [Live demo](https://pharmacy-pos-xmo2.vercel.app)
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-###  Job Finder Platform
-> A robust full-stack job portal facilitating real-time interactions between employers and tech talent.
+###  [Thai Visa Copilot](https://github.com/Naingzwehtut/thai-visa-copilot)
+> An AI agent that helps people find the right Thai visa.
 
-*   **Architecture:** Built on a secure REST API backend coupled with modern user authentication protocols.
-*   **UX Focus:** Responsive layout showcasing streamlined application workflows and clean data presentation.
+*   **How it works:** Claude tool use plus a rule-based eligibility engine, cited sources and human handoff for risky cases.
+*   **Quality:** 71 tests and evals running in CI.
     </td>
     <td width="50%" valign="top">
 
-###  Forex News Dashboard
-> A financial news aggregator built specifically to capture macroeconomic market sentiment.
+###  [Trading Journal](https://github.com/Naingzwehtut/tradeJournal_fullstack)
+> The journal I built for my own day trading.
 
-*   **Data Filtering:** Fast keyword and asset class isolation designed to prevent information overload during volatile economic releases.
-*   **Design:** High-density, minimal distraction UI optimized for quick information parsing.
+*   **Features:** Log trades, tag mistakes, and track win rate, risk-to-reward and strategy performance.
+*   **Built with:** React, Flask, PostgreSQL and JWT auth. [Live demo](https://trade-journal-fullstack.vercel.app)
     </td>
   </tr>
 </table>
@@ -110,15 +110,14 @@ I am a Computer Science student passionate about building highly performant, rea
 ##  Currently Learning
 
 -  **Deep Diving:** System Design basics, advanced backend architectures, and production scaling.
--  **Quantitative Finance:** Exploring financial data analysis and algorithmic trading strategies via Python.
+-  **AI Agents:** Building reliable LLM agents with tool use, guardrails and evals.
 
 ---
 
 ##  Strategic Goals
 
--  **Quantitative Finance:** Design, backtest, and deploy robust algorithmic trading systems.
 -  **Core Engineering:** Transition from student projects to building production-level, scalable software.
--  **Industry Experience:** Secure a Software Engineering or FinTech internship to tackle real-world architecture challenges.
+-  **Industry Experience:** Secure a Software Engineering internship (co-op 2027) to tackle real-world architecture challenges.
 -  **Open Source:** Actively contribute to modern web ecosystems and open-source developer tools.
 
 ---
